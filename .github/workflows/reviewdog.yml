@@ -163,7 +163,7 @@ jobs:
         # @config-manager:end github-app-token
         with:
           client-id: ${{ vars.MIRRORING_CLIENT_ID }}
-          private-key: ${{ secrets.MIRRORING_PRIVATE_KEY }}
+          private-key: "${{ secrets.MIRRORING_PRIVATE_KEY }}"
           owner: northwood-labs
           repositories: |
             git-mirrors
